@@ -134,3 +134,5 @@ button:focus-visible{outline:3px solid #ffd99a;outline-offset:4px}
 .map .dash{fill:none;stroke:#f8efdc;stroke-width:2;stroke-dasharray:7 8}
 .map circle{fill:var(--burgundy)}.map .heart{fill:#9c1c3c}
 .map .answer{font:400 1.8rem/1.5 Aurore,cursive;color:var(--burgundy);margin:.6rem 0}
+/* hide the YouTube mini player, the song keeps playing */
+#player{opacity:0;pointer-events:none}
