@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#26080f">
+<title>For Rana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<section id="gate">
+  <h1 class="script">For Rana</h1>
+  <p class="under">sealed with all my heart</p>
+  <button id="envelope" class="envelope locked" aria-label="Locked envelope">
+    <span class="env-back"></span>
+    <span class="env-paper"><b class="script">Happy New Year</b><i>my love</i></span>
+    <span class="env-front"><i class="stamp"><svg id="stamp" viewBox="-50 -60 100 120"></svg></i><i class="postmark">SFAX<br>31 · XII · 2026</i><b class="script">My dearest Rana</b></span>
+    <span class="env-flap"></span>
+    <span class="twine"></span>
+    <span class="seal"><i class="script">R</i></span>
+    <span class="lock"><svg viewBox="0 0 48 58"><path class="shackle" d="M13 27V17a11 11 0 0 1 22 0v10"/><path class="body" d="M8 27h32c4 8 4 17-2 24-9 7-19 7-28 0-6-7-6-16-2-24Z"/><circle cx="24" cy="39" r="4"/><path d="M22 41h4l2 9h-8Z"/></svg></span>
+  </button>
+  <p id="hint">This letter is locked. Tap it.</p>
+
+  <div id="quiz" class="quiz" hidden>
+    <div class="quiz-card paper" role="dialog" aria-labelledby="q">
+      <p id="q">Do you love me more, or sleep?</p>
+      <div class="answers">
+        <button data-a="me">Me</button>
+        <button data-a="sleep">Sleep</button>
+      </div>
+      <p id="reply" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<main id="story" hidden>
+  <section class="bouquet-sec">
+    <h2 class="script">Happy New Year</h2>
+    <svg id="bouquet" viewBox="0 0 700 860" role="img" aria-label="A large bouquet of dahlias and roses"></svg>
+    <p id="wish" class="wish" aria-live="polite"></p>
+  </section>
+
+  <section class="letter-sec">
+    <article class="letter paper">
+      <header><span class="postmark">31 · XII<br>2026</span></header>
+      <p class="script greet">To my dear Rana,</p>
+      <p class="first">If the new year gave me only one wish, I would not have to think about it. I would wish for you to stay, not for a season and not for a year, but for a whole life.</p>
+      <p>I want the big days with you, and I want the small ones even more: slow mornings, long walks, silly arguments about nothing, and laughing before either of us can stay upset.</p>
+      <p>I want to know you at every age. I want to see what makes you smile years from now, and I hope that somewhere in the answer there is still me.</p>
+      <p>When life is kind, I want to celebrate it beside you. When it is heavy, I want to carry it with you. Wherever we end up, I would like it to be home because you are there.</p>
+      <p>So this is my wish for 2027, and for every year after it: may we keep choosing each other, patiently and honestly, again and again.</p>
+      <p class="big">May you stay my whole life.<br>Inshallah, all the years, together.</p>
+      <p class="script sign">Forever yours</p>
+      <span class="wax script">R</span>
+    </article>
+  </section>
+
+  <section class="album-sec">
+    <h2 class="script">Our little album</h2>
+    <div id="book">
+      <div class="leaf cover"><p class="script">Rana &amp; me</p><i>open me</i></div>
+      <div class="leaf paper"><figure class="f1"><img src="images/photo1.jpg" alt="The two of us in a selfie"></figure><p>That look. Yes, that one.<br>I never stood a chance.</p></div>
+      <div class="leaf paper"><figure class="f2"><img src="images/photo2.jpg" alt="Our two shadows close together"></figure><p>Even our shadows<br>refuse to stand apart.</p></div>
+      <div class="leaf paper"><figure class="f3"><img src="images/photo3.jpg" alt="Rana playing with a cat"></figure><p>Stealing hearts again.<br>Even the cat gave up.</p></div>
+      <div class="leaf paper"><figure class="f4"><img src="images/photo4.jpg" alt="Rana sitting on a blue scooter"></figure><p>Pyjamas, fluffy slippers,<br>still my favorite view.</p></div>
+      <div class="leaf paper end"><p class="script">to be continued...</p><p>the next pages are waiting for us</p></div>
+    </div>
+    <div class="turn"><button id="prev">Previous page</button><button id="next">Turn the page</button></div>
+  </section>
+
+  <section class="music-sec">
+    <svg id="garden" viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="music">
+      <div class="disc" id="disc"><span>&#10084;</span></div>
+      <p class="sticker fav">Favorite<br>person <span>&#10549;</span></p>
+      <div class="card">
+        <p class="now">Now playing</p>
+        <img src="images/photo1.jpg" alt="">
+        <p class="track">we fell in love in october</p>
+        <p class="artist">girl in red</p>
+        <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Song position">
+        <div class="controls">
+          <button id="hearts" aria-label="Send hearts">&#10047;</button>
+          <button id="back" aria-label="Back 10 seconds">&#9198;&#65038;</button>
+          <button id="play" aria-label="Play">&#9654;&#65038;</button>
+          <button id="fwd" aria-label="Forward 10 seconds">&#9197;&#65038;</button>
+          <button id="loop" aria-label="Repeat" aria-pressed="true">&#8635;</button>
+        </div>
+        <div class="times"><span id="t1">0:00</span><span id="t2">0:00</span></div>
+      </div>
+      <p class="sticker love">i love you.</p>
+    </div>
+  </section>
+
+  <section class="end-sec">
+    <div class="telegram map paper">
+      <p class="punch script">Do you have a map?</p>
+      <svg viewBox="0 0 320 150" aria-hidden="true"><path class="road" d="M28 122C90 150 100 60 160 82S232 130 252 62"/><path class="dash" d="M28 122C90 150 100 60 160 82S232 130 252 62"/><circle cx="28" cy="122" r="8"/><path class="heart" d="M270 46c-22-13-27-31-12-35 6-2 11 2 12 7 1-5 6-9 12-7 15 4 10 22-12 35Z"/></svg>
+      <p class="answer">Because I keep getting lost in your eyes.</p>
+      <p>And honestly, I never want to find my way out.</p>
+    </div>
+    <p id="count"></p>
+    <div class="ask">
+      <p>One last question: will you be mine in 2027 too?</p>
+      <div id="choices"><button id="yes">Yes, always</button><button id="no">No</button></div>
+    </div>
+    <p id="final" class="script" hidden>Best answer of the whole year. I love you, Rana.</p>
+  </section>
+</main>
+
+<div id="player" hidden><div id="yt"></div></div>
+<audio id="mp3" src="song.mp3" preload="auto" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
